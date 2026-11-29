@@ -1,0 +1,31 @@
+## Metodologia e papéis
+
+O projeto usou Scrum, com adaptações para o trabalho individual e para o calendário da disciplina. O Jira registrou o backlog, os objetivos das sprints, as subtarefas, as estimativas em pontos e o andamento no quadro. O GitHub concentrou o código e o histórico de commits. Os vídeos de review mostraram o quadro e as funcionalidades em execução.
+
+Ricardo Naves Ranzatti, único integrante do Grupo 9, atuou como **Product Owner (PO)**, priorizando histórias e definindo o escopo das sprints. Também implementou e testou o sistema e organizou as entregas. Fabíola S. F. Pereira atuou como cliente no contexto da disciplina e orientou o alinhamento dos requisitos.
+
+## Cronograma e resultados
+
+O calendário da disciplina reservou **26/10/2026** para o workshop de requisitos e o kick-off. O ciclo acadêmico teve quatro sprints, de 28/10 a 29/11. A primeira organizou o projeto. As três seguintes planejaram uma história de produto cada, com oito subtarefas por história, totalizando 24 subtarefas.
+
+| Sprint | Período de 2026 | Cerimônias no calendário | Resultado |
+| --- | --- | --- | --- |
+| 1 | 28/10 a 02/11 | Kick-off em 26/10 e registro do quadro em 02/11 | **SCRUM-5.** Escolha das tecnologias, criação do repositório e organização de oito histórias no backlog. |
+| 2 | 04/11 a 11/11 | Planning em 03/11 e Review em 12/11 | **SCRUM-10.** Cadastro integrado ao PostgreSQL. Oito subtarefas e 23 pontos estimados. |
+| 3 | 14/11 a 22/11 | Planning em 13/11 e Review em 23/11 | **SCRUM-11.** Consulta e edição de perfil. Oito subtarefas e 29 pontos estimados. A proteção do perfil no servidor ainda estava incompleta no encerramento. |
+| 4 | 25/11 a 29/11 | Planning em 24/11 e Review em 30/11 | **SCRUM-12.** Criação e edição de clubes, gestão de membros e controle de acesso do organizador. Oito subtarefas e 31 pontos estimados. A primeira leitura por ISBN foi acrescentada ao fluxo. |
+
+O burndown da Sprint 1 usa a **quantidade de tickets**. O trabalho restante passou de um ticket para zero no início do período e permaneceu em zero até o fim.
+
+## Transbordos e evolução do backlog
+
+Os registros das quatro primeiras sprints não mostram transferência de tickets em aberto para a sprint seguinte. O quadro da Sprint 4 registrou a SCRUM-12 como concluída. A proteção do perfil da SCRUM-11 ficou pendente no fechamento e foi corrigida depois. A página [Requisitos](Requisitos) descreve a situação atual do código.
+
+O backlog inicial tinha oito histórias, da SCRUM-10 à SCRUM-17. Três entraram nas sprints de implementação. Cadastro e gestão de clubes foram entregues, e o perfil ficou parcialmente atendido naquele fechamento. As cinco histórias restantes e duas melhorias foram planejadas nas Sprints 5 e 6.
+
+| Planejamento ao fim da Sprint 4 | Histórias e melhorias |
+| --- | --- |
+| Sprint 5 | SCRUM-43 · Visualizar os clubes dos quais participo. SCRUM-13 · Sugerir livros para leitura. SCRUM-14 · Votar no Livro do Mês. |
+| Sprint 6 | SCRUM-15 · Gerenciar encontros. SCRUM-16 · Participar do fórum. SCRUM-17 · Consultar histórico e avaliar livros. SCRUM-42 · Excluir clube com confirmação pelo nome. |
+
+Os sete itens foram implementados em código local após o fechamento da Sprint 4. A validação manual com contas diferentes confirmou a identificação do leitor autenticado e a listagem dos clubes em que ele participa (SCRUM-43). A atualização do Jira com os resultados das validações das Sprints 5 e 6 está pendente.
