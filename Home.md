@@ -17,13 +17,37 @@ Organizar um grupo de leitura envolve manter os dados do clube atualizados, sabe
 
 ## Telas do sistema
 
-### Administração de um clube
+### Editar clube
 
-<img width="1170" height="818" alt="Tela de edição de clube com o formulário e a seção de membros" src="https://github.com/user-attachments/assets/18c3ca8a-9fae-443f-ad81-cf0c2690be50" />
+<img width="1136" height="593" alt="Tela Editar clube com nome, descrição e lista de clubes" src="https://github.com/user-attachments/assets/561bb800-67a9-4c3c-b196-5daf6f1b864f" />
 
-### Primeira leitura por ISBN
+### Membros
 
-<img width="758" height="811" alt="Consulta por ISBN de O Hobbit com capa e dados do livro" src="https://github.com/user-attachments/assets/39477eef-a787-4df6-a5df-7cc101d8b75c" />
+<img width="1151" height="600" alt="Aba Membros com a lista de participantes e ações" src="https://github.com/user-attachments/assets/14aad9fe-820b-4f4a-bcdc-95b394e336d4" />
+
+### Sugestões
+
+<img width="1171" height="590" alt="Aba Sugestões com formulário e lista de livros sugeridos" src="https://github.com/user-attachments/assets/aa723e03-d3c9-4ee6-85d4-c5a1c5673874" />
+
+### Livro do Mês
+
+<img width="1151" height="582" alt="Aba Livro do Mês com a opção de abrir uma votação" src="https://github.com/user-attachments/assets/8419b983-f0fe-44a0-8124-6dab9fe45fa1" />
+
+### Encontros
+
+<img width="1142" height="597" alt="Aba Encontros com a lista de reuniões agendadas" src="https://github.com/user-attachments/assets/22eb5edb-0319-464b-8d40-9f9f7e2ac319" />
+
+### Fórum
+
+<img width="1160" height="597" alt="Aba Fórum com filtro por capítulo e formulário de mensagem" src="https://github.com/user-attachments/assets/7eeaeeb0-f844-405f-9a63-14eda5281e91" />
+
+### Histórico
+
+<img width="1138" height="603" alt="Aba Histórico com leituras concluídas e formulário de conclusão" src="https://github.com/user-attachments/assets/6982ba35-4395-44d3-9c44-2f47caafc998" />
+
+### ISBN
+
+<img width="1144" height="1092" alt="Aba ISBN com capa e dados preenchidos de A Guerra dos Tronos" src="https://github.com/user-attachments/assets/7688a8bc-23ce-40c2-97c7-5e6e29745b1a" />
 
 ## Documentação
 
