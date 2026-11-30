@@ -17,15 +17,21 @@ O calendário da disciplina reservou **26/10/2026** para o workshop de requisito
 
 O burndown da Sprint 1 usa a **quantidade de tickets**. O trabalho restante passou de um ticket para zero no início do período e permaneceu em zero até o fim.
 
+<img width="2545" height="830" alt="Burndown da Sprint 1 no Jira, de um ticket restante para zero" src="https://github.com/user-attachments/assets/ae3ac9b9-a654-4ede-99a3-cdfef9b90f7f" />
+
 ## Transbordos e evolução do backlog
 
 Os registros das quatro primeiras sprints não mostram transferência de tickets em aberto para a sprint seguinte. O quadro da Sprint 4 registrou a SCRUM-12 como concluída. A proteção do perfil da SCRUM-11 ficou pendente no fechamento e foi corrigida depois. A página [Requisitos](Requisitos) descreve a situação atual do código.
 
 O backlog inicial tinha oito histórias, da SCRUM-10 à SCRUM-17. Três entraram nas sprints de implementação. Cadastro e gestão de clubes foram entregues, e o perfil ficou parcialmente atendido naquele fechamento. As cinco histórias restantes e duas melhorias foram planejadas nas Sprints 5 e 6.
 
+<img width="1312" height="548" alt="Backlog inicial do Jira com as oito histórias de produto" src="https://github.com/user-attachments/assets/0c194ec6-452d-4a97-91f1-64cb1f127dba" />
+
 | Planejamento ao fim da Sprint 4 | Histórias e melhorias |
 | --- | --- |
 | Sprint 5 | SCRUM-43 · Visualizar os clubes dos quais participo. SCRUM-13 · Sugerir livros para leitura. SCRUM-14 · Votar no Livro do Mês. |
 | Sprint 6 | SCRUM-15 · Gerenciar encontros. SCRUM-16 · Participar do fórum. SCRUM-17 · Consultar histórico e avaliar livros. SCRUM-42 · Excluir clube com confirmação pelo nome. |
+
+<img width="1819" height="832" alt="Backlog registrado ao fim da Sprint 4 com os itens planejados para as Sprints 5 e 6" src="https://github.com/user-attachments/assets/6ae683a8-0d5f-4430-ae07-16de7a62e51b" />
 
 Os sete itens foram implementados em código local após o fechamento da Sprint 4. A validação manual com contas diferentes confirmou a identificação do leitor autenticado e a listagem dos clubes em que ele participa (SCRUM-43). A atualização do Jira com os resultados das validações das Sprints 5 e 6 está pendente.
