@@ -31,7 +31,7 @@ Organizar um grupo de leitura envolve manter os dados do clube atualizados, sabe
 
 ### Livro do Mês
 
-<img width="1151" height="582" alt="Aba Livro do Mês com a opção de abrir uma votação" src="https://github.com/user-attachments/assets/8419b983-f0fe-44a0-8124-6dab9fe45fa1" />
+<img width="1160" height="568" alt="Aba Livro do Mês com votação aberta e O Nome do Vento como opção" src="https://github.com/user-attachments/assets/6405cce9-f062-400c-8302-c7ac729abbdc" />
 
 ### Encontros
 
