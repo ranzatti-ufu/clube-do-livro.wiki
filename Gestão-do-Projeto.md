@@ -34,4 +34,14 @@ O backlog inicial tinha oito histórias, da SCRUM-10 à SCRUM-17. Três entraram
 
 <img width="1819" height="832" alt="Backlog registrado ao fim da Sprint 4 com os itens planejados para as Sprints 5 e 6" src="https://github.com/user-attachments/assets/6ae683a8-0d5f-4430-ae07-16de7a62e51b" />
 
-Os sete itens foram implementados em código local após o fechamento da Sprint 4. A validação manual com contas diferentes confirmou a identificação do leitor autenticado e a listagem dos clubes em que ele participa (SCRUM-43). A atualização do Jira com os resultados das validações das Sprints 5 e 6 está pendente.
+Os sete itens foram implementados em código local após o fechamento da Sprint 4.
+
+## Fechamento da Sprint 5
+
+A Sprint 5 foi concluída com três histórias validadas manualmente.
+
+- **SCRUM-43 — Clubes Participantes.** A listagem foi conferida com contas diferentes.
+- **SCRUM-13 — Sugestões.** Um membro enviou uma sugestão de livro e conferiu que ela permaneceu na lista após salvar.
+- **SCRUM-14 — Livro do Mês.** O fluxo foi validado da abertura da votação ao encerramento e à exibição do resultado. A [Home](https://github.com/ranzatti-ufu/clube-do-livro/wiki#livro-do-m%C3%AAs) mostra a rodada aberta durante o teste.
+
+A validação dos itens da Sprint 6 segue como próxima etapa.
