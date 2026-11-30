@@ -39,7 +39,7 @@ Organizar um grupo de leitura envolve manter os dados do clube atualizados, sabe
 
 ### Fórum
 
-<img width="1160" height="597" alt="Aba Fórum com filtro por capítulo e formulário de mensagem" src="https://github.com/user-attachments/assets/7eeaeeb0-f844-405f-9a63-14eda5281e91" />
+<img width="1175" height="552" alt="Aba Fórum com mensagens dos capítulos 3 e 5 e spoilers ocultos" src="https://github.com/user-attachments/assets/52fa6b9e-d8cf-47e3-b5b3-294d2b8a5749" />
 
 ### Histórico
 
