@@ -51,7 +51,7 @@ A Sprint 6 foi concluída com os quatro itens previstos.
 - **SCRUM-15 — Encontros.** O organizador agenda, edita e remove encontros. Os membros consultam a programação do clube.
 - **SCRUM-16 — Fórum.** Os membros publicam mensagens por capítulo e podem revelar spoilers quando desejarem. A [Home mostra o controle de spoilers](https://github.com/ranzatti-ufu/clube-do-livro/wiki#f%C3%B3rum).
 - **SCRUM-17 — Histórico e avaliações.** O organizador registra a conclusão de uma leitura, e os membros podem publicar nota e resenha.
-- **SCRUM-42 — Exclusão do clube.** O organizador confirma a exclusão digitando o nome do clube. O clube excluído deixa de aparecer na lista.
+- **SCRUM-42 — Exclusão do clube.** **Entregue e validada.** O organizador confirma a exclusão digitando o nome do clube. O clube excluído deixa de aparecer na lista.
 
 ## Balanço final do backlog
 
