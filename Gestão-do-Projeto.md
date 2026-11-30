@@ -44,4 +44,15 @@ A Sprint 5 foi concluída com três histórias validadas manualmente.
 - **SCRUM-13 — Sugestões.** Um membro enviou uma sugestão de livro e conferiu que ela permaneceu na lista após salvar.
 - **SCRUM-14 — Livro do Mês.** O fluxo foi validado da abertura da votação ao encerramento e à exibição do resultado. A [Home](https://github.com/ranzatti-ufu/clube-do-livro/wiki#livro-do-m%C3%AAs) mostra a rodada aberta durante o teste.
 
-A validação dos itens da Sprint 6 segue como próxima etapa.
+## Fechamento da Sprint 6
+
+A Sprint 6 foi concluída com os quatro itens previstos.
+
+- **SCRUM-15 — Encontros.** O organizador agenda, edita e remove encontros. Os membros consultam a programação do clube.
+- **SCRUM-16 — Fórum.** Os membros publicam mensagens por capítulo e podem revelar spoilers quando desejarem. A [Home mostra o controle de spoilers](https://github.com/ranzatti-ufu/clube-do-livro/wiki#f%C3%B3rum).
+- **SCRUM-17 — Histórico e avaliações.** O organizador registra a conclusão de uma leitura, e os membros podem publicar nota e resenha.
+- **SCRUM-42 — Exclusão do clube.** O organizador confirma a exclusão digitando o nome do clube. O clube excluído deixa de aparecer na lista.
+
+## Balanço final do backlog
+
+O projeto encerrou seis sprints. As Sprints 1 a 4 seguiram o calendário acadêmico. As Sprints 5 e 6 concluíram as atividades restantes antes da entrega final. Ao fim da Sprint 6, as oito histórias do backlog inicial e os dois itens acrescentados ao Jira, SCRUM-42 e SCRUM-43, estavam concluídos. A busca de ISBN para a primeira leitura também foi entregue como melhoria do produto.
